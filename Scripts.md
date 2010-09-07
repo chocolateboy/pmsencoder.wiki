@@ -42,20 +42,33 @@ Alternatively, a script directory path can be specified in a script e.g. in the 
 
 ## Syntax
 
-Scripts use a [[pattern-action|http://en.wikipedia.org/wiki/AWK]] DSL that takes a combination of input arguments and transforms it into a PMS **command**. Each mapping from input to command is specified in a **profile** block and multiple profiles can be defined within a **config** block. The keywords within this DSL are methods and the values are either variables or datatypes such as strings, integers, lists and associative arrays. Note: keywords and variable names are case-sensitive.
+Scripts use a [[pattern-action|http://en.wikipedia.org/wiki/AWK]] DSL that takes a combination of input arguments and transforms it into a PMS **command**. The keywords within this DSL are methods, many of which take blocks (i.e. closures) as arguments. A number of global variables can be accessed within scripts. Note: keywords and variable names are case-sensitive. Also note that keywords (methods) and the blocks that correspond to them (the blocks passed to those methods) are used interchangeably in the following description e.g. "profile" and "profile block" refer to the same entity (a profile is defined in a profile block).
+
+Each mapping from a set of inputs to a command is defined in a **profile** block, and multiple profiles can be defined within a **config** block. A profile consists of a **pattern** and an **action**. A pattern consists of one or more **match** statements, and an action consists of one or more action statements. If a pattern block matches the input parameters, then the corresponding action block is executed. This can happen multiple times, i.e. multiple different profiles can match a given input. Any changes in the input performed in one matching profile are passed through to subsequent profiles.
+
+The DSL is not limited to the following keywords and their arguments. Arbitrary Groovy statements can appear anywhere inside any of these blocks. These can define and modify local and global variables and perform arbitrary calculations e.g..
+
+```javascript
+config {
+    def nbcores = $PMS.getConfiguration().getNumberOfCpuCores() // set a local variable
+    $DEFAULT_MENCODER_ARGS = [ '-lavcopts', "threads=$nbcores" ] // set a global variable (this particular one is set by default)
+
+    profile('Example Profile') {
+        // ...
+    }
+}
+```
 
 ### Keywords
 
 #### config
 
-A config block is the top-level of a script. It can contain arbitrary statements defining and modifying local and global variables as well as profile definitions.
+A config block is the top-level of a script. It contains one or more profiles.
 
 Example:
 
 ```javascript
 config {
-    def localVariable = 42 // define a local variable in scope throughout this config
-    $YOUTUBE_ACCEPT -= [ 37 ] // modify a global variable (disable 1080p)
     profile('Empty Profile') { }
 }
 ```

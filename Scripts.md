@@ -31,8 +31,8 @@ The default location for a custom PMSEncoder script is the PMS directory. If a f
 
 Alternatively, one or more scripts can be placed in the default PMSEncoder script directory. This can either be:
 
-1. a `pmsencoder` subdirectory of the PMS directory e.g. /path/to/PMS/pmsencoder/
-2. a `pmsencoder` subdirectory of the PMS plugins directory e.g. /path/to/PMS/plugins/pmsencoder/
+1. a `pmsencoder` subdirectory of the PMS directory e.g. `/path/to/PMS/pmsencoder/`
+2. a `pmsencoder` subdirectory of the PMS plugins directory e.g. `/path/to/PMS/plugins/pmsencoder/`
 
 As with the default script, these scripts can a `.conf` or `.groovy` extension e.g. `site.conf`, `another-site.groovy`.
 
@@ -56,6 +56,6 @@ Example:
 config {
     def localVariable = 42 // define a local variable in scope throughout this config
     $YOUTUBE_ACCEPT -= [ 37 ] // modify a global variable (disable 1080p)
-    profile('Example Profile') { }
+    profile('Empty Profile') { }
 }
 ```

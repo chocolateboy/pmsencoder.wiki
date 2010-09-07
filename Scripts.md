@@ -64,7 +64,7 @@ The list of MEncoder args for this request. By default this is a copy of `$DEFAU
 
 This is a list of the default MEncoder arguments. The current value is defined in the [[builtin `pmsencoder.conf`|http://github.com/chocolateboy/pmsencoder/blob/plugin/src/main/resources/pmsencoder.groovy]] as :
 
-```
+```javascript
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
 
     // the default MEncoder args - these can be redefined in a custom config file

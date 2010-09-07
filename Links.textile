@@ -1,0 +1,2 @@
+* "Web Scraping Tools":http://forum.xbmc.org/showthread.php?t=57386
+* "Monitor Filesystem Access on Mac OS X":http://superuser.com/questions/97980/view-filesystem-access-in-real-time-on-mac-os-x (e.g. to find out which PMS.conf PMS is using) 

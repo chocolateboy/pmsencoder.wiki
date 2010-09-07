@@ -54,11 +54,13 @@ config {
 
 ### Variables
 
-#### $ARGS
+The following variables are available within PMSEncoder scripts. Each variable name is followed by its scope (i.e. the topmost block in which it is defined) in parentheses.
+
+#### $ARGS (Profile)
 
 The list of MEncoder args for this request. By default this is a copy of `$DEFAULT_MENCODER_ARGS`.
 
-#### $DEFAULT_MENCODER_ARGS
+#### $DEFAULT_MENCODER_ARGS (Config)
 
 This is a list of the default MEncoder arguments. The current value is defined in the [[builtin `pmsencoder.conf`|http://github.com/chocolateboy/pmsencoder/blob/plugin/src/main/resources/pmsencoder.groovy]] as :
 
@@ -79,7 +81,7 @@ This is a list of the default MEncoder arguments. The current value is defined i
     ]
 ```
 
-Example: 
+##### Example 
 
 Globally double the cache size:
 
@@ -95,15 +97,15 @@ config {
 
 The name/path of the program to be used to execute the command. This defaults to the system's MEncoder path (which can be overridden by the `mencoder_path` option in `PMS.conf`).
 
-This can be modified to use a different transcoder e.g. vlc, youtube-dl or hls-player. If it is modified, it is up to the code in the action to set up `$ARGS` correctly (e.g. using `$OUTPUT` and `$URI`). If not modified, then PMSEncoder  automatically appends [ `$URI`, '-o', `$OUTPUT` ] to `$ARGS` before running the command.
+This can be modified to use a different transcoder e.g. vlc, youtube-dl or hls-player. If it is modified, it is up to the code in the action to set up `$ARGS` correctly (e.g. using `$OUTPUT` and `$URI`). If not modified, then PMSEncoder  automatically appends `[ $URI, '-o', $OUTPUT ]` to `$ARGS` before running the command.
 
-Example:
+##### Example
 
 #### $OUTPUT (Profile)
 
 This is the path to the FIFO used by PMS. It should only be necessary to consult this if setting a custom transcoder via `$EXECUTABLE`.
 
-Example:
+##### Example
 
 #### $PMS (Config)
 
@@ -120,17 +122,16 @@ config {
             match { nbcores > 4 }
         }
 
-        action {
-            // ...
-        }
+        action { ... }
+    }
 }
 ```
     
 #### $URI (Profile)
 
-The URI of the current web page or video. This is the videostream URI from WEB.conf or the enclosure URI from the Web feed.
+The URI of the current web page or video. This is the `videostream` URI from `WEB.conf` or the enclosure URI from the Web feed.
 
-Example:
+##### Example
 
 ```javascript
 config {
@@ -139,9 +140,7 @@ config {
             match { $URI == 'http://www.example.com' }
         }
 
-        action {
-            // ...
-        }
+        action { ... }
     }
 }
 ```
@@ -149,3 +148,5 @@ config {
 #### $YOUTUBE_ACCEPT (Config)
 
 A list of integers corresponding to YouTube formats (full list here).
+
+##### Example

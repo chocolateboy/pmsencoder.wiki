@@ -42,7 +42,7 @@ Alternatively, a script directory path can be specified in a script e.g. in the 
 
 ## Syntax
 
-Scripts use a [[pattern-action|http://en.wikipedia.org/wiki/AWK]] DSL that takes a combination of input arguments and transforms it into a PMS **command**. Each mapping from input to command is specified in a **profile** block and multiple profiles can be defined within a **config** block. The keywords within this DSL are methods and the values are either variables or datatypes such as strings, integers, lists and associative arrays. Note: keywords are case-sensitive.
+Scripts use a [[pattern-action|http://en.wikipedia.org/wiki/AWK]] DSL that takes a combination of input arguments and transforms it into a PMS **command**. Each mapping from input to command is specified in a **profile** block and multiple profiles can be defined within a **config** block. The keywords within this DSL are methods and the values are either variables or datatypes such as strings, integers, lists and associative arrays. Note: keywords and variable names are case-sensitive.
 
 ### Keywords
 

@@ -1,8 +1,8 @@
-PMSEncoder is designed to make it easy to perform custom web-scraping tasks. This is done by writing short scripts. The scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a [[domain-specific language|http://en.wikipedia.org/wiki/Domain-specific_language]] tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with [[regular expressions|http://www.regular-expressions.info/quickstart.html]] may be required for some sites.
+PMSEncoder is designed to make it easy to configure PS3 Media Server (PMS) web video streaming for a wide range of sites. This is done by writing short configuration files called **scripts**. Scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a [[domain-specific language|http://en.wikipedia.org/wiki/Domain-specific_language]] tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with [[regular expressions|http://www.regular-expressions.info/quickstart.html]] may be required for some sites.
 
 ## Locations
 
-There are three ways to add scripts. For simple cases, profiles (see below) can be added to a single script in the PMS directory. For a more modular setup, scripts can be dropped into a script directory. This can either be in a default location or in an alternative location specified in a script.
+There are three ways to add scripts. For simple cases, multiple profiles (see below) can be added to a single script in the PMS directory. For a more modular setup, scripts can be dropped into a script directory. This can either be in a default location or in an alternative location specified in a script.
 
 ### Default script
 

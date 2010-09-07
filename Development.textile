@@ -1,4 +1,4 @@
-To build PMSEncoder (e.g. to apply/test fixes), you'll need to install the PMS and "RegExPlus":http://codesaway.info/RegExPlus/ jars in your local Maven repo:
+To build PMSEncoder (e.g. to apply/test fixes), you'll need to install the PMS and [[RegExPlus|http://codesaway.info/RegExPlus/]] jars in your local Maven repo:
 
 ```sh
     mvn install:install-file -DgroupId=com.google.code.ps3mediaserver \

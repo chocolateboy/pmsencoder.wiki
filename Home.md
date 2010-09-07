@@ -1,1 +1,1 @@
-Welcome to the PMSEencoder wiki!
+Welcome to the PMSEncoder wiki!

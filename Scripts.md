@@ -17,7 +17,7 @@ config {
 }
 ```
 
-Scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a simple [[domain-specific language|http://en.wikipedia.org/wiki/Domain-specific_language]] tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with [[regular expressions|http://www.regular-expressions.info/quickstart.html]] may be required for some sites.
+Scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a simple [[domain-specific language|http://en.wikipedia.org/wiki/Domain-specific_language]] (DSL) tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with [[regular expressions|http://www.regular-expressions.info/quickstart.html]] may be required for some sites.
 
 ## Locations
 

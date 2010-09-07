@@ -1,0 +1,20 @@
+PMSEncoder is designed to make it easy to perform custom web-scraping tasks. This is done by writing short scripts. The scripts are written in Groovy using a domain-specific language tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with regular expressions may be required for some sites.
+
+## Locations
+
+There are three ways to add scripts. For simple cases, profiles (see below) can be added to a single script in the PMS directory. For a more modular setup, scripts can be dropped into a script directory. This can either be in a default location or in an alternative location specified in a script.
+
+### Default script
+
+The default location for a custom PMSEncoder script is the PMS directory. If a file called `pmsencoder.conf` or `pmsencoder.groovy` is found in this location, then it is loaded when the PMSEncoder plugin is initialized.
+
+### Default script directory
+
+Alternatively, one or more scripts can be placed in the default PMSEncoder script directory. This can either be:
+
+1. a `pmsencoder` subdirectory of the PMS directory e.g. /path/to/PMS/pmsencoder/
+2. a `pmsencoder` subdirectory of the PMS plugins directory e.g. /path/to/PMS/plugins/pmsencoder/
+
+### Custom script directory
+
+Alternatively, a script directory path can be specified in a script e.g. in the default script. This is done by means of the $SCRIPT_DIRECTORY variable (see below).

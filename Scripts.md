@@ -17,7 +17,7 @@ config {
 }
 ```
 
-Scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a [[domain-specific language|http://en.wikipedia.org/wiki/Domain-specific_language]] tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with [[regular expressions|http://www.regular-expressions.info/quickstart.html]] may be required for some sites.
+Scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a simple [[domain-specific language|http://en.wikipedia.org/wiki/Domain-specific_language]] tailored to common web-scraping and transcoder configuration tasks within PMS. The syntax should be easy to pick up for anyone familiar with JavaScript, Java, PHP &c.. In addition, a basic familiarity with [[regular expressions|http://www.regular-expressions.info/quickstart.html]] may be required for some sites.
 
 ## Locations
 
@@ -42,3 +42,20 @@ Alternatively, a script directory path can be specified in a script e.g. in the 
 
 ## Syntax
 
+Scripts use a [[pattern-action|http://en.wikipedia.org/wiki/AWK]] DSL that takes a combination of input arguments and transforms it into a PMS **command**. Each mapping from input to command is specified in a **profile** block and multiple profiles can be defined within a **config** block. The keywords within this DSL are methods and the values are either variables or datatypes such as strings, integers, lists and associative arrays. Note: keywords are case-sensitive.
+
+### Keywords
+
+#### config
+
+A config block is the top-level of a script. It can contain arbitrary statements defining and modifying local and global variables as well as profile definitions.
+
+Example:
+
+```javascript
+config {
+    def localVariable = 42 // define a local variable in scope throughout this config
+    $YOUTUBE_ACCEPT -= [ 37 ] // modify a global variable (disable 1080p)
+    profile('Example Profile') { }
+}
+```

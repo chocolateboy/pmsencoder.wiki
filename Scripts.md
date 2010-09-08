@@ -101,6 +101,8 @@ This can be modified to use a different transcoder e.g. vlc, youtube-dl or hls-p
 
 ##### Example
 
+#### $MATCHES
+
 #### $OUTPUT (Profile)
 
 This is the path to the FIFO used by PMS. It should only be necessary to consult this if setting a custom transcoder via `$EXECUTABLE`.

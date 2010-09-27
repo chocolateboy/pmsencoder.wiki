@@ -16,7 +16,7 @@ config {
 
 ### Methods
 
-# [[profile|Script:Profile]]
+#### [[profile|Script:Profile]]
 
 Define a profile. See the profile page for more details.
 

@@ -43,18 +43,10 @@ config {
 Variables are scoped to a block and any blocks it contains. Unless otherwise stated, methods are scoped only to their
 enclosing block.
 
-* Config
-  * Variables
-  * Methods
-    * Profile
-      * Variables
-      * Methods
-        * Pattern
-          * Variables
-          * Methods
-        * Action
-          * Variables
-          * Methods
+* [[Script:Config]]
+    * [[Script:Profile]]
+        * [[Script:Pattern]]
+        * [[Script:Action]]
 
 #### config
 

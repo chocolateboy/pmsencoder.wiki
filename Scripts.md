@@ -11,7 +11,7 @@ config {
 
         action {
             // grab the .asx file and extract the first stream into $URI
-            scrape '<Ref\\s+href="(?<$URI>[^"]+)"\\s*/>'
+            scrape '<Ref\\s+href="(?<URI>[^"]+)"\\s*/>'
         }
     }
 }
@@ -38,7 +38,23 @@ config {
 }
 ```
 
-### Keywords
+### Variables and Methods
+
+Variables are scoped to a block and any blocks it contains. Unless otherwise stated, methods are scoped only to their
+enclosing block.
+
+* Config
+  * Variables
+  * Methods
+    * Profile
+      * Variables
+      * Methods
+        * Pattern
+          * Variables
+          * Methods
+        * Action
+          * Variables
+          * Methods
 
 #### config
 

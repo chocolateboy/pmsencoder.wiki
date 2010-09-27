@@ -8,7 +8,7 @@ config {
 }
 ```
 
-* [[Config|Script:Config]]
+* **Config**
     * [[Profile|Script:Profile]]
         * [[Pattern|Script:Pattern]]
         * [[Action|Script:Action]]

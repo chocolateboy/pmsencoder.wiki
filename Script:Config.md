@@ -16,6 +16,10 @@ config {
 
 ### Methods
 
+# [[profile|Script:Profile]]
+
+Define a profile. See the profile page for more details.
+
 ### Variables
 
 The following variables are available within PMSEncoder scripts. Each variable name is followed by its scope (i.e. the topmost block in which it is defined) in parentheses.

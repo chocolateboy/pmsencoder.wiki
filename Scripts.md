@@ -46,7 +46,7 @@ enclosing block.
 * [[Config|Script:Config]]
     * [[Profile|Script:Profile]]
         * [[Pattern|Script:Pattern]]
-        * [[|ction|Script:Action]]
+        * [[Action|Script:Action]]
 
 #### config
 

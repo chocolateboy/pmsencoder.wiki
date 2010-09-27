@@ -8,6 +8,12 @@ config {
 }
 ```
 
+* [[Config|Script:Config]]
+    * [[Profile|Script:Profile]]
+        * [[Pattern|Script:Pattern]]
+        * [[Action|Script:Action]]
+
+
 ### Methods
 
 ### Variables

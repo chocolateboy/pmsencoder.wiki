@@ -1,4 +1,4 @@
-To build PMSEncoder, you'll need to have [[Apache Maven|http://maven.apache.org/] installed (tested on Maven 2.2.1, but should work with Maven 3.x).
+To build PMSEncoder, you'll need to have [[Apache Maven|http://maven.apache.org/]] installed (tested on Maven 2.2.1, but should work with Maven 3.x).
 
 You'll need to install the PMS and [[RegExPlus|http://codesaway.info/RegExPlus/]] jars in your local Maven repo (adjust the paths to the jars accordingly):
 

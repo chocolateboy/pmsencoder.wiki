@@ -19,5 +19,5 @@ Then run the default Maven goal to test:
 And the assembly goal to build the PMSEncoder jar in the <code>targets</code> directory:
 
 ```sh
-    mvn assembly:assembly
+    mvn package assembly:single
 ```

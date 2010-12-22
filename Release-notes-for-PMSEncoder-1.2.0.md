@@ -1,4 +1,4 @@
-This release fixes the recent YouTube breakage, and adds a large number of fixes and features. See the [[changelog|https://github.com/chocolateboy/pmsencoder/blob/master/Changes]] for an overview.
+This release fixes the recent YouTube breakage, and adds a large number of fixes and features. See the [[changelog|https://github.com/chocolateboy/pmsencoder/raw/master/Changes]] for an overview.
 
 If you were previously using a `pmsencoder.conf` or `pmsencoder.groovy` script with PMSEncoder, it will need to be updated (and moved - see below). Updated versions of all the scripts posted on the [[forum|http://ps3mediaserver.org/forum/]] can be found [[here|https://github.com/chocolateboy/pmsencoder/tree/master/misc/scripts]]. If you've developed your own scripts, then post in the [[main thread|http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776&start=0#p22479]] for updates.
 

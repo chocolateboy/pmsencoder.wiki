@@ -2,7 +2,7 @@ This release fixes the recent YouTube breakage, and adds a large number of new f
 
 If you were previously using a `pmsencoder.conf` or `pmsencoder.groovy` script with PMSEncoder, it will need to be updated (and moved - see below). Updated versions of all the scripts posted on the [[forum|http://ps3mediaserver.org/forum/]] can be found [[here|https://github.com/chocolateboy/pmsencoder/tree/master/misc/scripts]]. If you've developed your own scripts, then post in the [[main thread|http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776&start=0#p22479]] for updates.
 
-This version adds 3 new PMS.conf options:
+This version adds 3 new `PMS.conf` options:
 
 ## pmsencoder.log.config
 

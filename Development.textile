@@ -1,25 +1,20 @@
-To build PMSEncoder, you'll need to have [[Apache Maven|http://maven.apache.org/]] installed (tested on Maven 2.2.1, but should work with Maven 3.x).
+To build PMSEncoder, you'll need to have [[Polyglot Maven|https://github.com/sonatype/polyglot-maven]] (pmvn) installed.
 
-You'll need to install the PMS and [[RegExPlus|http://codesaway.info/RegExPlus/]] jars in your local Maven repo (adjust the paths to the jars accordingly):
+First of all, download and install the external dependencies (this only needs to be done once):
 
 ```sh
-    mvn install:install-file -DgroupId=com.google.code.ps3mediaserver \
-        -DartifactId=ps3-media-server \
-        -Dversion=1.20.412 -Dpackaging=jar -Dfile=/path/to/pms.jar
-
-    mvn install:install-file -DgroupId=info.codesaway.util.regexplus \
-        -DartifactId=regex-plus \
-        -Dversion=2010-05-05 -Dpackaging=jar -Dfile=/path/to/RegExPlus.jar
+    pmvn com.savage7.maven.plugins:maven-external-dependency-plugin:resolve-external
+    pmvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
 ```
 
 Then run the default Maven goal to test:
 
 ```sh
-    mvn
+    pmvn
 ```
 
 And the assembly goal to build the PMSEncoder jar in the <code>targets</code> directory:
 
 ```sh
-    mvn package assembly:single
+    pmvn package assembly:single
 ```

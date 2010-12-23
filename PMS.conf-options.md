@@ -10,4 +10,4 @@ Scripts must now be placed in a directory i.e. `pmsencoder.conf` and `pmsencoder
 
 ## pmsencoder.script.poll
 
-Scripts can be made hot-swappable with this property. If set to an integer value n greater than 1, the script directory is polled for changes every n seconds, and, if any of the scripts are modified, they are all reloaded. This allows scripts to be developed interactively, without having to restart PMS to test every change.
+Scripts can be made hot-swappable with this property. If set to an integer value n greater than 1, the script directory is polled for changes every n seconds, and, if any of the scripts have been modified, they are all reloaded. This allows scripts to be developed interactively, without having to restart PMS to test every change.

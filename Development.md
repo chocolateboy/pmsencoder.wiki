@@ -1,4 +1,4 @@
-To build PMSEncoder, you'll need to have [[Maven|http://maven.apache.org/]] (2.x or 3.x) installed. On Ubuntu, this is provided by the `maven2` package.
+To build PMSEncoder, you'll need to have [[Maven|http://maven.apache.org/]] (2.x or 3.x) installed. On Debian/Ubuntu, this is provided by the `maven2` package.
 
 First of all, download and install the external dependencies (this only needs to be done once):
 

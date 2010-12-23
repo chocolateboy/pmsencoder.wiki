@@ -65,7 +65,7 @@ script {
 
 #### $PMS (Script)
 
-This is an instance of PMS. See the PMS documentation/source for available methods.
+This is the PMS singleton. See the PMS documentation/source for available methods.
 
 Example:
 

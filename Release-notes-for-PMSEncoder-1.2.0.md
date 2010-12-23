@@ -1,5 +1,5 @@
 This release fixes the recent YouTube breakage, and adds a number of fixes and features. See the [[changelog|https://github.com/chocolateboy/pmsencoder/raw/master/Changes]] for an overview.
 
-If you were previously using a `pmsencoder.conf` or `pmsencoder.groovy` script with PMSEncoder, it will need to be updated (and moved - see the `[[pmsencoder.script.directory|PMS.conf options]]` option for more details). Updated versions of all the scripts posted on the [[forum|http://ps3mediaserver.org/forum/]] can be found [[here|https://github.com/chocolateboy/pmsencoder/tree/master/misc/scripts]]. If you've developed your own scripts, then post in the [[main thread|http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776&start=0#p22479]] for updates.
-
 This version adds 3 new `PMS.conf` options: `pmsencoder.log.config`, `pmsencoder.script.directory` and `pmsencoder.script.poll`. See the [[PMS.conf options]] page for more details.
+
+If you were previously using a `pmsencoder.conf` or `pmsencoder.groovy` script with PMSEncoder, it will need to be updated (and moved - see the `[[pmsencoder.script.directory|PMS.conf options]]` option for more details). Updated versions of all the scripts posted on the [[forum|http://ps3mediaserver.org/forum/]] can be found [[here|https://github.com/chocolateboy/pmsencoder/tree/master/misc/scripts]]. If you've developed your own scripts, then post in the [[main thread|http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776&start=0#p22479]] for updates.

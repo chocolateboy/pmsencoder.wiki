@@ -1,5 +1,5 @@
 Welcome to the PMSEncoder wiki!
 
-* To build PMSEncoder from source, see [[here|Development]]
+* [[How to build PMSEncoder from source|Development]]
 * [[Release Notes]]
 * [[PMS.conf options]]

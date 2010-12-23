@@ -1,14 +1,14 @@
-A config block is the top-level of a script. It contains one or more profiles.
+A script block is the top-level of a script. It contains one or more profiles.
 
 Example:
 
 ```javascript
-config {
+script {
     profile('Empty Profile') { }
 }
 ```
 
-* **Config**
+* **Script**
     * [[Profile|Script:Profile]]
         * [[Pattern|Script:Pattern]]
         * [[Action|Script:Action]]
@@ -28,14 +28,14 @@ The following variables are available within PMSEncoder scripts. Each variable n
 
 The list of MEncoder args for this request. By default this is a copy of `$DEFAULT_MENCODER_ARGS`.
 
-#### $DEFAULT_MENCODER_ARGS (Config)
+#### $DEFAULT_MENCODER_ARGS (Script)
 
 This is a list of the default MEncoder arguments. The current value is defined in the [[builtin `pmsencoder.conf`|http://github.com/chocolateboy/pmsencoder/blob/plugin/src/main/resources/pmsencoder.groovy]] as :
 
 ```javascript
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
 
-    // the default MEncoder args - these can be redefined in a custom config file
+    // the default MEncoder args - these can be redefined in a user script
     $DEFAULT_MENCODER_ARGS = [
         '-prefer-ipv4',
         '-oac', 'lavc',
@@ -54,7 +54,7 @@ This is a list of the default MEncoder arguments. The current value is defined i
 Globally double the cache size:
 
 ```javascript
-config {
+script {
     $DEFAULT_MENCODER_ARGS -= [ '-cache', '16384' ]
     $DEFAULT_MENCODER_ARGS += [ '-cache', '32768' ]
     // ...
@@ -77,14 +77,14 @@ This is the path to the FIFO used by PMS. It should only be necessary to consult
 
 ##### Example
 
-#### $PMS (Config)
+#### $PMS (Script)
 
 This is an instance of PMS. See the PMS documentation/source for available methods.
 
 Example:
 
 ```javascript
-config {
+script {
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
     
     profile ('YouTube Extreme HD') {
@@ -104,7 +104,7 @@ The URI of the current web page or video. This is the `videostream` URI from `WE
 ##### Example
 
 ```javascript
-config {
+script {
     profile ('Example') {
         pattern {
             match { $URI == 'http://www.example.com' }
@@ -115,7 +115,7 @@ config {
 }
 ```
 
-#### $YOUTUBE_ACCEPT (Config)
+#### $YOUTUBE_ACCEPT (Script)
 
 A list of integers corresponding to YouTube formats (full list here).
 

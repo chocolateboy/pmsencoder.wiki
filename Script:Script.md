@@ -26,11 +26,11 @@ The following variables are available within PMSEncoder scripts. Each variable n
 
 #### $ARGS (Profile)
 
-The list of MEncoder args for this request. By default this is a copy of `$DEFAULT_MENCODER_ARGS`.
+The list of transcoder args for this request. By default this is a copy of `$DEFAULT_TRANSCODER_ARGS`.
 
-#### $DEFAULT_MENCODER_ARGS (Script)
+#### $DEFAULT_TRANSCODER_ARGS (Script)
 
-This is a list of the default MEncoder arguments. The current value is defined in the [[builtin `pmsencoder.conf`|http://github.com/chocolateboy/pmsencoder/blob/plugin/src/main/resources/pmsencoder.groovy]] as :
+This is a list of the default transcoder arguments. The current value is defined in the [[builtin `pmsencoder.conf`|http://github.com/chocolateboy/pmsencoder/blob/plugin/src/main/resources/pmsencoder.groovy]] as :
 
 ```javascript
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
@@ -55,27 +55,13 @@ Globally double the cache size:
 
 ```javascript
 script {
-    $DEFAULT_MENCODER_ARGS -= [ '-cache', '16384' ]
-    $DEFAULT_MENCODER_ARGS += [ '-cache', '32768' ]
+    $DEFAULT_TRANSCODER_ARGS -= [ '-cache', '16384' ]
+    $DEFAULT_TRANSCODER_ARGS += [ '-cache', '32768' ]
     // ...
 }
 ```
 
-#### $EXECUTABLE (Profile)
-
-The name/path of the program to be used to execute the command. This defaults to the system's MEncoder path (which can be overridden by the `mencoder_path` option in `PMS.conf`).
-
-This can be modified to use a different transcoder e.g. vlc, youtube-dl or hls-player. If it is modified, it is up to the code in the action to set up `$ARGS` correctly (e.g. using `$OUTPUT` and `$URI`). If not modified, then PMSEncoder  automatically appends `[ $URI, '-o', $OUTPUT ]` to `$ARGS` before running the command.
-
-##### Example
-
 #### $MATCHES
-
-#### $OUTPUT (Profile)
-
-This is the path to the FIFO used by PMS. It should only be necessary to consult this if setting a custom transcoder via `$EXECUTABLE`.
-
-##### Example
 
 #### $PMS (Script)
 

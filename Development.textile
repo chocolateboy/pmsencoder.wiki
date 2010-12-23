@@ -1,20 +1,20 @@
-To build PMSEncoder, you'll need to have [[Polyglot Maven|https://github.com/sonatype/polyglot-maven]] (pmvn) installed.
+To build PMSEncoder, you'll need to have [[Maven|http://maven.apache.org/]] (2.x or 3.x) installed. On Ubuntu, this is provided by the `maven2` package.
 
 First of all, download and install the external dependencies (this only needs to be done once):
 
 ```sh
-    pmvn com.savage7.maven.plugins:maven-external-dependency-plugin:resolve-external
-    pmvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
+    mvn com.savage7.maven.plugins:maven-external-dependency-plugin:resolve-external
+    mvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
 ```
 
 Then run the default Maven goal to test:
 
 ```sh
-    pmvn
+    mvn
 ```
 
 And the assembly goal to build the PMSEncoder jar in the <code>targets</code> directory:
 
 ```sh
-    pmvn package assembly:single
+    mvn package assembly:single
 ```

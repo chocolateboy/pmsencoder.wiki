@@ -1,4 +1,4 @@
-PMSEncoder supports the following protocols in WEB.conf:
+PMSEncoder supports the following protocols (e.g. in WEB.conf):
 
 * br
 * cue

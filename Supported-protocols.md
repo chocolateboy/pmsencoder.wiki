@@ -1,0 +1,34 @@
+PMSEncoder supports the following protocols in WEB.conf:
+
+* br
+* cue
+* dvb
+* dvd
+* dvdnav
+* ffmpeg
+* file
+* ftp
+* http
+* http_proxy
+* https
+* icyx
+* mf
+* mms
+* mmsh
+* mmshttp
+* mmst
+* mmsu
+* mpst
+* noicyx
+* pvr
+* rtp
+* rtsp
+* screen
+* sdp
+* smb
+* sop
+* tivo
+* tv
+* udp
+* unsv
+* vcd

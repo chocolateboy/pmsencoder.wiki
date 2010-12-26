@@ -1,0 +1,1 @@
+This release adds support for many new protocols, including sop:// and dvb://. The full list can be found [[Supported Protocols|here]].

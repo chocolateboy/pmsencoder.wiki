@@ -1,4 +1,4 @@
-PMSEncoder supports the following protocols (e.g. in WEB.conf):
+PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following protocols:
 
 * br
 * cue

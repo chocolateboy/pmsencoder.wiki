@@ -101,19 +101,11 @@ script {
 }
 ```
 
-#### $EXECUTABLE (Profile)
-
-The name/path of the program to be used to execute the command. This defaults to the system's MEncoder path (which can be overridden by the `mencoder_path` option in `PMS.conf`).
-
-This can be modified to use a different transcoder e.g. vlc, youtube-dl or hls-player. If it is modified, it is up to the code in the action to set up `$ARGS` correctly (e.g. using `$OUTPUT` and `$URI`). If not modified, then PMSEncoder  automatically appends `[ $URI, '-o', $OUTPUT ]` to `$ARGS` before running the command.
-
-##### Example
-
 #### $MATCHES
 
-#### $OUTPUT (Profile)
+#### $TRANSCODER_OUT (Profile)
 
-This is the path to the FIFO used by PMS. It should only be necessary to consult this if setting a custom transcoder via `$EXECUTABLE`.
+This is the path to the FIFO read by PMS. It should only be necessary to consult this if setting a custom transcoder via `$TRANSCODER`.
 
 ##### Example
 

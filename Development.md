@@ -7,7 +7,7 @@ First of all, download and install the external dependencies (this only needs to
     mvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
 ```
 
-Note: the second command may take several minutes.
+Note: the first command may take several minutes.
 
 Then run the default Maven goal to test:
 

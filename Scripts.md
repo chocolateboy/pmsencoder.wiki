@@ -3,7 +3,7 @@ PMSEncoder is designed to make it easy to configure PS3 Media Server (PMS) web v
 Here's a short example:
 
 ```javascript
-config {
+script {
     profile ('Politiek 24') {
         pattern {
             match { $URI == 'http://livestreams.omroep.nl/nos/politiek24-bb' }
@@ -23,12 +23,12 @@ Scripts are written in [[Groovy|http://groovy.codehaus.org/]] using a simple [[d
 
 Scripts use a [[pattern-action|http://en.wikipedia.org/wiki/AWK]] DSL that takes a combination of input arguments and transforms it into a PMS **command**. The keywords within this DSL are methods, many of which take blocks (i.e. closures) as arguments. A number of global variables can be accessed within scripts. Note: keywords and variable names are case-sensitive. Also note that keywords (methods) and the blocks that correspond to them (the blocks passed to those methods) are used interchangeably in the following description e.g. "profile" and "profile block" refer to the same entity (a profile is defined in a profile block).
 
-Each mapping from a set of inputs to a command is defined in a **profile** block, and multiple profiles can be defined within a **config** block. A profile consists of a **pattern** and an **action**. A pattern consists of one or more **match** statements, and an action consists of one or more action statements. If a pattern block matches the input parameters, then the corresponding action block is executed. This can happen multiple times, i.e. multiple different profiles can match a given input. Any changes in the input performed in one matching profile are passed through to subsequent profiles.
+Each mapping from a set of inputs to a command is defined in a **profile** block, and multiple profiles can be defined within a **script** block. A profile consists of a **pattern** and an **action**. A pattern consists of one or more **match** statements, and an action consists of one or more action statements. If a pattern block matches the input parameters, then the corresponding action block is executed. This can happen multiple times, i.e. multiple different profiles can match a given input. Any changes in the input performed in one matching profile are passed through to subsequent profiles.
 
 The DSL is not limited to the following keywords and their arguments. Arbitrary Groovy statements can appear anywhere inside any of these blocks. These can define and modify local and global variables and perform arbitrary calculations e.g..
 
 ```javascript
-config {
+script {
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores() // set a local variable
     $DEFAULT_MENCODER_ARGS = [ '-lavcopts', "threads=$nbcores" ] // set a global variable (this particular one is set by default)
 
@@ -43,19 +43,19 @@ config {
 Variables are scoped to a block and any blocks it contains. Unless otherwise stated, methods are scoped only to their
 enclosing block.
 
-* [[Config|Script:Config]]
+* [[Script|Script:Script]]
     * [[Profile|Script:Profile]]
         * [[Pattern|Script:Pattern]]
         * [[Action|Script:Action]]
 
-#### config
+#### script
 
-A config block is the top-level of a script. It contains one or more profiles.
+A script block is the top-level of a script. It contains one or more profiles.
 
 Example:
 
 ```javascript
-config {
+script {
     profile('Empty Profile') { }
 }
 ```
@@ -68,14 +68,14 @@ The following variables are available within PMSEncoder scripts. Each variable n
 
 The list of MEncoder args for this request. By default this is a copy of `$DEFAULT_MENCODER_ARGS`.
 
-#### $DEFAULT_MENCODER_ARGS (Config)
+#### $DEFAULT_TRANSCODER_ARGS (Script)
 
 This is a list of the default MEncoder arguments. The current value is defined in the [[builtin `pmsencoder.conf`|http://github.com/chocolateboy/pmsencoder/blob/plugin/src/main/resources/pmsencoder.groovy]] as :
 
 ```javascript
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
 
-    // the default MEncoder args - these can be redefined in a custom config file
+    // the default MEncoder args - these can be redefined in a custom script
     $DEFAULT_MENCODER_ARGS = [
         '-prefer-ipv4',
         '-oac', 'lavc',
@@ -94,7 +94,7 @@ This is a list of the default MEncoder arguments. The current value is defined i
 Globally double the cache size:
 
 ```javascript
-config {
+script {
     $DEFAULT_MENCODER_ARGS -= [ '-cache', '16384' ]
     $DEFAULT_MENCODER_ARGS += [ '-cache', '32768' ]
     // ...
@@ -117,14 +117,14 @@ This is the path to the FIFO used by PMS. It should only be necessary to consult
 
 ##### Example
 
-#### $PMS (Config)
+#### $PMS (Script)
 
 This is an instance of PMS. See the PMS documentation/source for available methods.
 
 Example:
 
 ```javascript
-config {
+script {
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
     
     profile ('YouTube Extreme HD') {
@@ -144,7 +144,7 @@ The URI of the current web page or video. This is the `videostream` URI from `WE
 ##### Example
 
 ```javascript
-config {
+script {
     profile ('Example') {
         pattern {
             match { $URI == 'http://www.example.com' }
@@ -155,7 +155,7 @@ config {
 }
 ```
 
-#### $YOUTUBE_ACCEPT (Config)
+#### $YOUTUBE_ACCEPT (Script)
 
 A list of integers corresponding to YouTube formats (full list here).
 

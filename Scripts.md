@@ -30,7 +30,7 @@ The DSL is not limited to the following keywords and their arguments. Arbitrary 
 ```javascript
 script {
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores() // set a local variable
-    $DEFAULT_MENCODER_ARGS = [ '-lavcopts', "threads=$nbcores" ] // set a global variable (this particular one is set by default)
+    $DEFAULT_TRANSCODER_ARGS = [ '-lavcopts', "threads=$nbcores" ] // set a global variable (this particular one is set by default)
 
     profile('Example Profile') {
         // ...
@@ -66,7 +66,7 @@ The following variables are available within PMSEncoder scripts. Each variable n
 
 #### $ARGS (Profile)
 
-The list of MEncoder args for this request. By default this is a copy of `$DEFAULT_MENCODER_ARGS`.
+The list of MEncoder args for this request. By default this is a copy of `$DEFAULT_TRANSCODER_ARGS`.
 
 #### $DEFAULT_TRANSCODER_ARGS (Script)
 
@@ -76,7 +76,7 @@ This is a list of the default MEncoder arguments. The current value is defined i
     def nbcores = $PMS.getConfiguration().getNumberOfCpuCores()
 
     // the default MEncoder args - these can be redefined in a custom script
-    $DEFAULT_MENCODER_ARGS = [
+    $DEFAULT_TRANSCODER_ARGS = [
         '-prefer-ipv4',
         '-oac', 'lavc',
         '-of', 'lavf',
@@ -95,8 +95,8 @@ Globally double the cache size:
 
 ```javascript
 script {
-    $DEFAULT_MENCODER_ARGS -= [ '-cache', '16384' ]
-    $DEFAULT_MENCODER_ARGS += [ '-cache', '32768' ]
+    $DEFAULT_TRANSCODER_ARGS -= [ '-cache', '16384' ]
+    $DEFAULT_TRANSCODER_ARGS += [ '-cache', '32768' ]
     // ...
 }
 ```

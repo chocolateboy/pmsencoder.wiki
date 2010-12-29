@@ -15,7 +15,7 @@ Then run the default Maven goal to test:
     mvn
 ```
 
-If there are errors/failures, take a look at `target/surefire-reports/index.html` and/or the .txt files in `target/surefire-reports`. 
+If there are errors/failures, take a look at `target/site/surefire-report.html` and/or the .txt files in `target/surefire-reports`. 
 
 Use the assembly goal to build the PMSEncoder jar in the <code>targets</code> directory:
 

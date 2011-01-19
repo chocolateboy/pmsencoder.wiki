@@ -1,0 +1,3 @@
+* [http://wiki.xbmc.org/index.php?title=HOW-TO_write_Media_Info_Scrapers_%28the_complete_dummies_guide%29 HOW-TO write Media Info Scrapers]
+* [http://forum.xbmc.org/showthread.php?t=57386 Web Scraping Tools]
+* [http://rg03.wordpress.com/2007/02/21/reverse-engineering-youtube/ Reverse engineering YouTube]

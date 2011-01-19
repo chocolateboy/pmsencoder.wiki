@@ -1,2 +1,0 @@
-* "HOW-TO write Media Info Scrapers":http://wiki.xbmc.org/index.php?title=HOW-TO_write_Media_Info_Scrapers_%28the_complete_dummies_guide%29
-* "Web Scraping Tools":http://forum.xbmc.org/showthread.php?t=57386

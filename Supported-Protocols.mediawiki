@@ -21,12 +21,15 @@ PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following proto
 * mpst
 * noicyx
 * pvr
+* rtmp
+* rtmpe
 * rtp
 * rtsp
 * screen
 * sdp
 * smb
 * sop
+* synacast
 * tivo
 * tv
 * udp

@@ -23,7 +23,6 @@ PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following proto
 * mpst
 * navix
 * noicyx
-* pmsencoder
 * pvr
 * rtmpdump
 * rtmpe

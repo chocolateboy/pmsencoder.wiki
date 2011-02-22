@@ -1,6 +1,7 @@
 PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following protocols:
 
 * br
+* concat
 * cue
 * dvb
 * dvd
@@ -8,6 +9,7 @@ PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following proto
 * ffmpeg
 * file
 * ftp
+* gopher
 * http
 * http_proxy
 * https
@@ -19,10 +21,16 @@ PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following proto
 * mmst
 * mmsu
 * mpst
+* navix
 * noicyx
+* pmsencoder
 * pvr
-* rtmp
+* rtmpdump
 * rtmpe
+* rtmp
+* rtmps
+* rtmpte
+* rtmpt
 * rtp
 * rtsp
 * screen
@@ -30,6 +38,7 @@ PMSEncoder provides PMS video support (e.g. in WEB.conf) for the following proto
 * smb
 * sop
 * synacast
+* tcp
 * tivo
 * tv
 * udp

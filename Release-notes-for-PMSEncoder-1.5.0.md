@@ -4,3 +4,5 @@ This is an interim revision released to make ongoing enhancements available at a
 * PMSEncoder now uses ffmpeg as the default transcoding engine. This is significantly more reliable than mencoder in most cases.
 * Scripts are now executed in stages (represented by the keyword used to define the script): `begin`, `init`, `script`, `check` and `end`. The standard library has been rewritten to use stages to correctly handle dependencies.
 * Global variables are now correctly handled. Application paths for downloaders and other tools can be placed in a customized version of [this script](https://github.com/chocolateboy/pmsencoder/blob/master/misc/scripts/BEGIN.groovy) ([direct link](https://github.com/chocolateboy/pmsencoder/raw/master/misc/scripts/BEGIN.groovy)) and added to the [[script directory|PMS.conf-options#pmsencoder.script.directory]]. In almost all cases, this should be **only script** in the directory.
+
+See the [[changelog|https://github.com/chocolateboy/pmsencoder/raw/master/Changes]] for more details.

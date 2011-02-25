@@ -39,3 +39,7 @@ The path to the get-flash-videos script e.g. `C:\\Apps\\Downloaders\\get_flash_v
 ## youtube-dl.path <a name="youtube-dl.path" />
 
 The path to the youtube-dl script e.g. `C:\\Apps\\Downloaders\\youtube-dl` on Windows or `/usr/bin/youtube-dl` on *nix.
+
+## sopcast.server.path <a name="sopcast.server.path" />
+
+The path to the SopCast server e.g. `C:\\Path\\To\\SopCast.exe` on Windows or `/usr/bin/sopcast-server` on *nix.

@@ -20,26 +20,15 @@ Paths to interpreters, downloaders and other third-party tools that are not (nec
 
 `rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe` 
 
-## perl.path <a name="perl.path" />
-
-The path to the perl interpreter e.g. `C:\\Perl\\bin\\perl.exe` on Windows or `/usr/bin/perl` on *nix.
-
-## python.path <a name="python.path" />
-
-The path to the python interpreter e.g. `C:\\Python\\bin\\python.exe` on Windows or `/usr/bin/python` on *nix.
-
-## rtmpdump.path <a name="rtmpdump.path" />
-
-The path to rtmpdump e.g. `C:\\Apps\\Downloaders\\rtmpdump.exe` on Windows or `/usr/bin/rtmpdump` on *nix.
-
-## get-flash-videos.path <a name="get-flash-videos.path" />
-
-The path to the get-flash-videos script e.g. `C:\\Apps\\Downloaders\\get_flash_videos` on Windows or `/usr/bin/get_flash_videos` on *nix.
-
-## youtube-dl.path <a name="youtube-dl.path" />
-
-The path to the youtube-dl script e.g. `C:\\Apps\\Downloaders\\youtube-dl` on Windows or `/usr/bin/youtube-dl` on *nix.
-
-## sopcast.server.path <a name="sopcast.server.path" />
-
-The path to the SopCast server e.g. `C:\\Path\\To\\SopCast.exe` on Windows or `/usr/bin/sopcast-server` on *nix.
+* get-flash-videos.path
+* hls-player.path
+* notify-send.path
+* perl.path
+* pplive.path
+* pplive.uri (default: http://127.0.0.1:8888)
+* python.path
+* rtmpdump.path
+* sopcast.server.path
+* sopcast.uri (default: http://127.0.0.1:8902/stream)
+* youtube-dl.max-quality (default: [22](https://secure.wikimedia.org/wikipedia/en/wiki/YouTube#Quality_and_codecs))
+* youtube-dl.path

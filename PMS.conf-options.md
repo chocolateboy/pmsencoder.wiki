@@ -20,15 +20,15 @@ Paths and settings for interpreters, downloaders and other third-party tools tha
 
 `rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe` 
 
-* get-flash-videos.path
-* hls-player.path
-* notify-send.path
-* perl.path
-* pplive.path
+* get-flash-videos.path ([site](https://code.google.com/p/get-flash-videos/))
+* hls-player.path ([site](http://code.google.com/p/hls-player/))
+* notify-send.path (Linux/Unix binary)
+* perl.path ([site](http://www.perl.org/get.html))
+* pplive.path ([site](http://pplive.en.softonic.com/))
 * pplive.uri (default: http://127.0.0.1:8888)
-* python.path
-* rtmpdump.path
-* sopcast.server.path
+* python.path ([site](http://www.python.org/getit/))
+* rtmpdump.path ([site](http://rtmpdump.mplayerhq.hu/))
+* sopcast.server.path ([site](http://www.sopcast.org/download/))
 * sopcast.uri (default: http://127.0.0.1:8902/stream)
 * youtube-dl.max-quality (default: [22](https://secure.wikimedia.org/wikipedia/en/wiki/YouTube#Quality_and_codecs))
-* youtube-dl.path
+* youtube-dl.path ([site](http://rg3.github.com/youtube-dl/))

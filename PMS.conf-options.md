@@ -14,9 +14,9 @@ Scripts must now be placed in a directory i.e. `pmsencoder.conf` and/or `pmsenco
 
 Scripts can be made hot-swappable with this property. If set to an integer value n greater than 1, the script directory is polled for changes every n seconds, and, if any of the scripts have been modified, they are all reloaded. This allows scripts to be developed interactively, without having to restart PMS to test every change.
 
-# Application paths <a name="external" />
+# Application settings <a name="external" />
 
-Paths to interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder. Note: backslashes in Windows paths should be doubled e.g.
+Paths and settings for interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder. Note: backslashes in Windows paths should be doubled e.g.
 
 `rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe` 
 

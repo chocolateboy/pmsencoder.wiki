@@ -28,7 +28,7 @@ Paths and settings for interpreters, downloaders and other third-party tools tha
 * pplive.uri (default: http://127.0.0.1:8888)
 * python.path ([site](http://www.python.org/getit/))
 * rtmpdump.path ([site](http://rtmpdump.mplayerhq.hu/))
-* sopcast.server.path ([site](http://www.sopcast.org/download/))
+* sopcast.path ([site](http://www.sopcast.org/download/))
 * sopcast.uri (default: http://127.0.0.1:8902/stream)
 * youtube-dl.max-quality (default: [22](https://secure.wikimedia.org/wikipedia/en/wiki/YouTube#Quality_and_codecs))
 * youtube-dl.path ([site](http://rg3.github.com/youtube-dl/))

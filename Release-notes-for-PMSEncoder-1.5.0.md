@@ -1,12 +1,12 @@
 This is an interim revision released to make ongoing enhancements available at a preliminary stage. Everything is likely to break/change in future releases, so investing time in either adding fixes/features to PMSEncoder itself, or developing non-trivial user scripts is not advised at the current time.
 
-# Known Issues
+# Known Issues <a name="Issues"></a>
 
 ## Windows
 * Due to a [bug](https://sourceforge.net/tracker/?func=detail&aid=3193688&group_id=205275&atid=992986) in the bundled ffmpeg.exe in recent revisions of PMS, PMSEncoder requires a build of PMS that's < [r477](https://code.google.com/p/ps3mediaserver/source/detail?r=477) or >= [r508](https://code.google.com/p/ps3mediaserver/source/detail?r=508) i.e. use the [official beta or a post-r507 build](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&start=80#p36904).
 * Profiles using MPlayer as a downloader don't currently work on Windows.
 
-# Upgrade notes
+# Upgrade notes <a name="Upgrade"></a>
 
 * Scripts are now bundled as a standard library. If you have downloaded any scripts, **they should all be removed**. If you have **developed** any scripts, please post on [the forum](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776#p22479) for updates.
 * Profiles that depend on external tools such as get-flash-videos/perl do not match unless paths for those tools have been defined in PMS.conf (see [[PMS.conf options|PMS.conf options#external]]).

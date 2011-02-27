@@ -2,8 +2,8 @@ This is an interim revision released to make ongoing enhancements available at a
 
 # Known Issues
 
-# Windows
-* Due to a bug in the bundled ffmpeg.exe in recent revisions of PMS, PMSEncoder requires a build of PMS that's < r477 or >= r509 i.e. use the official beta or a build released after 2011-02-26.
+## Windows
+* Due to a [bug](https://sourceforge.net/tracker/?func=detail&aid=3193688&group_id=205275&atid=992986) in the bundled ffmpeg.exe in recent revisions of PMS, PMSEncoder requires a build of PMS that's < [r477](https://code.google.com/p/ps3mediaserver/source/detail?r=477) or >= [r508](https://code.google.com/p/ps3mediaserver/source/detail?r=508) i.e. use the official beta or a build released after 2011-02-26.
 * Profiles using MPlayer as a downloader don't currently work on Windows.
 
 # Upgrade notes

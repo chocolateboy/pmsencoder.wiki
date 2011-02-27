@@ -1,5 +1,13 @@
 This is an interim revision released to make ongoing enhancements available at a preliminary stage. Everything is likely to break/change in future releases, so investing time in either adding fixes/features to PMSEncoder itself, or developing non-trivial user scripts is not advised at the current time.
 
+# Known Issues
+
+# Windows
+* Due to a bug in the bundled ffmpeg.exe in recent revisions of PMS, PMSEncoder requires a build of PMS that's < r477 or >= r509 i.e. use the official beta or a build released after 2011-02-26.
+* Profiles using MPlayer as a downloader don't currently work on Windows.
+
+# Upgrade notes
+
 * Scripts are now bundled as a standard library. If you have downloaded any scripts, **they should all be removed**. If you have **developed** any scripts, please post on [the forum](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776#p22479) for updates.
 * Profiles that depend on external tools such as get-flash-videos/perl do not match unless paths for those tools have been defined in PMS.conf (see [[PMS.conf options|PMS.conf options#external]]).
 * PMSEncoder now uses ffmpeg as the default transcoding engine. This is significantly more reliable than mencoder in most cases.

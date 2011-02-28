@@ -8,7 +8,7 @@ This is an interim revision released to make ongoing enhancements available at a
 
 # Upgrade notes <a name="Upgrade"></a>
 
-* Scripts are now bundled as a standard library. If you have downloaded any scripts, **they should all be removed** (i.e. the scripts directory should be **empty or removed**). If you have **developed** any scripts, please post on [the forum](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776#p22479) for updates. **Scripts should not be copied from the standard library to the scripts directory.**
+* Scripts are now bundled as a standard library. If you have downloaded any scripts, **they should all be removed** (or the scripts directory can be removed). Unless explicitly advised to download a script from the forum or the example script directory, scripts should **not** be downloaded from GitHub and placed in the scripts directory (this was never recommended, and is now **guaranteed to break PMSEncoder**). If you have **developed** any scripts, please post on [the forum](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=8776#p22479) for updates.
 * Profiles that depend on external tools such as get-flash-videos/perl do not match unless **paths for those tools have been defined in PMS.conf** (see [[PMS.conf options|PMS.conf options#external]]).
 * PMSEncoder now uses ffmpeg as the default transcoding engine. This is significantly more reliable than mencoder in most cases.
 * Scripts are now executed in stages (represented by the keyword used to define the script): `begin`, `init`, `script`, `check` and `end`. The standard library has been rewritten to use stages to correctly handle dependencies.

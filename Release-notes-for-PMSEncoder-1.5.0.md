@@ -1,4 +1,4 @@
-This is an interim revision released to make ongoing enhancements available at a preliminary stage. Everything is likely to break/change in future releases, so investing time in either adding fixes/features to PMSEncoder itself, or developing non-trivial user scripts is not advised at the current time.
+The 1.5.x series of revisions are interim builds released to make ongoing enhancements available at a preliminary stage. There are known issues with these releases on Windows, so upgrading on that platform is neither necessary nor advised unless you wish to try out new fixes/features. In either case, please read the notes below carefully before reporting issues.
 
 # Known Issues <a name="Issues"></a>
 

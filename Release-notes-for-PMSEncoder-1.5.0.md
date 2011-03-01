@@ -3,7 +3,7 @@ The 1.5.x series of revisions are interim builds released to make ongoing enhanc
 # Known Issues <a name="Issues"></a>
 
 ## Windows
-* Due to a [bug](https://sourceforge.net/tracker/?func=detail&aid=3193688&group_id=205275&atid=992986) in the bundled ffmpeg.exe in recent revisions of PMS, PMSEncoder requires a build of PMS that's < [r477](https://code.google.com/p/ps3mediaserver/source/detail?r=477) or >= [r508](https://code.google.com/p/ps3mediaserver/source/detail?r=508) i.e. use the [pms-mlx, official beta or a post-r507 build](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&start=80#p36904).
+* Due to a [bug](https://sourceforge.net/tracker/?func=detail&aid=3193688&group_id=205275&atid=992986) in the bundled ffmpeg.exe in recent revisions of PMS, PMSEncoder requires a build of PMS that's < [r477](https://code.google.com/p/ps3mediaserver/source/detail?r=477) or >= [r508](https://code.google.com/p/ps3mediaserver/source/detail?r=508) i.e. use the [pms-mlx, the official beta or a post-r507 build](http://ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&start=80#p36904).
 * Profiles using MPlayer as a downloader don't currently work on Windows.
 
 # Upgrade notes <a name="Upgrade"></a>

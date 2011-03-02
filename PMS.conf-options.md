@@ -20,9 +20,9 @@ Paths and settings for interpreters, downloaders and other third-party tools tha
 
 `rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe`
 
-In addition, third-party applications should be installed in paths **without spaces** on Windows e.g.
+In addition, third-party command-line applications should be installed in paths **without spaces** on Windows e.g.
 
-`rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe`
+`rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe` rather than `C:\\Program Files\\rtmpdump\\rtmpdump.exe`
 
 * get-flash-videos.path ([site](https://code.google.com/p/get-flash-videos/))
 * hls-player.path ([site](http://code.google.com/p/hls-player/))

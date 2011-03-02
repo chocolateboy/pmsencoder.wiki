@@ -20,7 +20,7 @@ Paths and settings for interpreters, downloaders and other third-party tools tha
 
 ## Windows
 
-Note: backslashes in Windows paths should be doubled e.g.
+Backslashes in Windows paths should be doubled e.g.
 
 `rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe`
 

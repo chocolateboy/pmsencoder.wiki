@@ -18,7 +18,11 @@ Scripts can be made hot-swappable with this property. If set to an integer value
 
 Paths and settings for interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder. Note: backslashes in Windows paths should be doubled e.g.
 
-`rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe` 
+`rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe`
+
+Third-party applications should be installed in paths **without spaces** on Windows e.g.
+
+`C:\Apps\\rtmpdump\\rtmpdump.exe`
 
 * get-flash-videos.path ([site](https://code.google.com/p/get-flash-videos/))
 * hls-player.path ([site](http://code.google.com/p/hls-player/))

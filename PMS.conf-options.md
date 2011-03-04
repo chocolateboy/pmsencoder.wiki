@@ -40,5 +40,6 @@ In addition, third-party command-line applications should be installed in paths 
 * rtmpdump.path ([site](http://rtmpdump.mplayerhq.hu/))
 * sopcast.path ([site](http://www.sopcast.org/download/))
 * sopcast.uri (default: http://127.0.0.1:8902/stream)
+* vlc.path ([site](http://www.videolan.org/vlc/))
 * youtube-dl.max-quality (default: [22](https://secure.wikimedia.org/wikipedia/en/wiki/YouTube#Quality_and_codecs))
 * youtube-dl.path ([site](http://rg3.github.com/youtube-dl/))

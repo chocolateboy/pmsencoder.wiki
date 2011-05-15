@@ -1,4 +1,4 @@
-The 1.5.x series of revisions are interim builds released to make ongoing enhancements available at a preliminary stage. There are known issues with these releases, so upgrading on that platform is neither necessary nor advised unless you wish to try out new fixes/features. In either case, please read the notes below carefully before reporting issues.
+The 1.5.x series of revisions are interim builds released to make ongoing enhancements available at a preliminary stage. There are known issues with these releases on Windows, so upgrading on that platform is neither necessary nor advised unless you wish to try out new fixes/features. In either case, please read the notes below carefully before reporting issues.
 
 # Known Issues <a name="Issues"></a>
 

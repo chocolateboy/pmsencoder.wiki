@@ -2,7 +2,7 @@ The 1.5.x series of releases are maintenance builds released to make ongoing fix
 
 # Prerequisites <a name="Prerequisites"></a>
 
-PMSEncoder requires PMS >= 1.30.0.
+As of PMSEncoder 1.5.7, versions of PS3 Media Server (PMS) older than 1.30.0 are no longer supported.
 
 # Upgrade notes (upgrading from PMSEncoder < 1.5.0) <a name="Upgrade"></a>
 

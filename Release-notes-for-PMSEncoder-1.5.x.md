@@ -11,4 +11,4 @@ PMSEncoder requires PMS >= 1.30.0.
 * PMSEncoder now uses ffmpeg as the default transcoding engine. This is significantly more reliable than mencoder in most cases.
 * Scripts are now executed in stages (represented by the keyword used to define the script): `begin`, `init`, `script`, `check` and `end`. The standard library has been rewritten to use stages to correctly handle dependencies.
 
-See the [[changelog|https://github.com/chocolateboy/pmsencoder/raw/master/Changes]] for more details.
+See the [[changelog|https://github.com/chocolateboy/pmsencoder/blob/1.5.x-maintenance/Changes]] for more details.

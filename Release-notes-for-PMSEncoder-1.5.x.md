@@ -1,4 +1,4 @@
-The 1.5.x series of releases are maintenance builds released to make ongoing enhancements available. Please read the notes below carefully before reporting issues.
+The 1.5.x series of releases are maintenance builds released to make ongoing fixes available. Please read the notes below carefully before reporting issues.
 
 # Prerequisites <a name="Prerequisites"></a>
 

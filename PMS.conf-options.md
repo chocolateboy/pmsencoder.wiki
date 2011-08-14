@@ -18,7 +18,7 @@ Scripts can be made hot-swappable with this property. If set to an integer value
 
 Paths and settings for interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder.
 
-## Windows
+## Windows <a name="Windows" />
 
 Backslashes in Windows paths should be doubled e.g.
 

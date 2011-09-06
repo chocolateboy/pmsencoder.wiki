@@ -3,7 +3,6 @@ To build PMSEncoder, you'll need to have [[Maven|http://maven.apache.org/]] 2.x 
 First of all, download and install the external dependencies (this only needs to be done if you get a "Failed to resolve artifact" error):
 
 ```sh
-    mvn com.savage7.maven.plugins:maven-external-dependency-plugin:clean-external
     mvn com.savage7.maven.plugins:maven-external-dependency-plugin:resolve-external
     mvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
 ```

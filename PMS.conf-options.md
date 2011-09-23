@@ -8,7 +8,7 @@ Absolute or relative (to the PMS working directory) path to a custom log4j.xml c
 
 ## pmsencoder.script.directory <a name="pmsencoder.script.directory" />
 
-Scripts must now be placed in a directory i.e. `pmsencoder.conf` and/or `pmsencoder.groovy` should be removed. Scripts must now end in `.groovy`. An absolute or relative (to the PMS working directory) path to a script directory can be defined with this property; otherwise, if it exists, PMSEncoder defaults to looking in the `pmsencoder` subdirectory of the PMS working directory.
+To add support for sites not supported by PMSEncoder out of the box, PMSEncoder can use custom scripts, similar to GreaseMonkey userscripts. These are written in [Groovy](http://groovy.codehaus.org/) (and should have a `.groovy` extension) and can be placed in a script directory. An absolute or relative (to the PMS working directory) path to a script directory can be defined with this property; otherwise, if it exists, PMSEncoder defaults to looking in the `pmsencoder` subdirectory of the PMS working directory.
 
 ## pmsencoder.script.poll <a name="pmsencoder.script.poll" />
 

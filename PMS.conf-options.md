@@ -42,4 +42,4 @@ In addition, third-party command-line applications should be installed in paths 
 * sopcast.uri (default: http://127.0.0.1:8902/stream)
 * vlc.path ([site](http://www.videolan.org/vlc/))
 * youtube-dl.max-quality (default: [22](https://secure.wikimedia.org/wikipedia/en/wiki/YouTube#Quality_and_codecs))
-* youtube-dl.path ([site](http://rg3.github.com/youtube-dl/))
+* youtube-dl.path ([site](http://rg3.github.com/youtube-dl/); [Windows .exe](http://youtube2mp3.sourceforge.net/runtime/youtube-dl.exe))

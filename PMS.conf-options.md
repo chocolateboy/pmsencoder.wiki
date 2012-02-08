@@ -28,7 +28,7 @@ In addition, third-party command-line applications should be installed in paths 
 
 `rtmpdump.path = C:\\Apps\\rtmpdump\\rtmpdump.exe` rather than `C:\\Program Files\\rtmpdump\\rtmpdump.exe`
 
-## Options
+## Options <a name="Options" />
 
 * get-flash-videos.path ([site](https://code.google.com/p/get-flash-videos/))
 * hls-player.path ([site](http://code.google.com/p/hls-player/))

@@ -14,7 +14,7 @@ PMSEncoder can use custom scripts, similar to [GreaseMonkey](https://secure.wiki
 
 Scripts can be made hot-swappable with this property. If set to an integer value n greater than 1, the script directory is polled for changes every n seconds, and, if any of the scripts have been modified, they are all reloaded. This allows scripts to be developed interactively, without having to restart PMS to test every change.
 
-# Application settings <a name="external" />
+# Application settings <a name="application-settings" />
 
 Paths and settings for interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder. Note: unless ortherwise indicated, paths should point to **executables** (e.g. `/python/scripts/youtube-dl`, `C:\\Scripts\\youtube-dl.exe`), **not** directories (e.g `/python/scripts`, `C:\\Scripts`).
 

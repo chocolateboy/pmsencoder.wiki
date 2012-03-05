@@ -16,7 +16,7 @@ Scripts can be made hot-swappable with this property. If set to an integer value
 
 # Application settings <a name="external" />
 
-Paths and settings for interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder. Note: unless ortherwise indicated, paths should point to **executables** (e.g. `/python/scripts/youtube-dl`, `C:\\Scripts\\youtube-dl.exe ), **not** directories (e.g `/python/scripts`, `C:\\Scripts`).
+Paths and settings for interpreters, downloaders and other third-party tools that are not (necessarily) specific to PMSEncoder. Note: unless ortherwise indicated, paths should point to **executables** (e.g. `/python/scripts/youtube-dl`, `C:\\Scripts\\youtube-dl.exe`), **not** directories (e.g `/python/scripts`, `C:\\Scripts`).
 
 ## Windows <a name="Windows" />
 

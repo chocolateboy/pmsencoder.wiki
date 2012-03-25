@@ -6,6 +6,10 @@ The following options can be defined in `PMS.conf` to customize PMSEncoder.
 
 Absolute or relative (to the PMS working directory) path to a custom log4j.xml config file. To store the PMSEncoder logfile under a different name, or in a different location, copy the [[built-in config file|https://github.com/chocolateboy/pmsencoder/blob/master/src/main/resources/log4j_default.xml]], and adjust the appender/File parameter. To decrease or increase the verbosity of the logfile, change category/priority to e.g. "WARN" or "TRACE" respectively.
 
+## pmsencoder.log.directory <a name="pmsencoder.log.directory" />
+
+By default, PMSEncoder writes to a logfile - pmsencoder.log - in the same directory that PMS uses for its [debug.log](http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=32731#p32731). This option allows the directory path to be overridden. The logfile directory is determined by checking the following values (in this order): 1) the `pmsencoder.log.directory` system property 2) the `pmsencoder.log.directory` PMS.conf option 3) the log directory used by PMS.
+
 ## pmsencoder.script.directory <a name="pmsencoder.script.directory" />
 
 PMSEncoder can use custom scripts, similar to [GreaseMonkey](https://secure.wikimedia.org/wikipedia/en/wiki/Greasemonkey) [userscripts](https://www.userscripts.org/), to add support for new sites. These are written in [Groovy](http://groovy.codehaus.org/) (and should have a `.groovy` extension) and can be placed in a script directory. An absolute or relative (to the PMS working directory) path to a script directory can be defined with this property; otherwise, if it exists, PMSEncoder defaults to looking in the `pmsencoder` subdirectory of the PMS working directory.

@@ -8,7 +8,7 @@ Absolute or relative (to the PMS working directory) path to a custom log4j.xml c
 
 ## pmsencoder.log.directory <a name="pmsencoder.log.directory" />
 
-By default, PMSEncoder writes to a logfile - pmsencoder.log - in the same directory that PMS uses for its [debug.log](http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=32731#p32731). This option allows a different directory to be specified (as an absolute path).The logfile directory is determined by checking the following values (in this order): 1) the `pmsencoder.log.directory` system property 2) the `pmsencoder.log.directory` PMS.conf option 3) the log directory used by PMS.
+By default, PMSEncoder writes to a logfile - pmsencoder.log - in the same directory that PMS uses for its [debug.log](http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=32731#p32731). This option allows a different directory to be specified (as an absolute path).The logfile directory is determined by checking the following values (in this order): 1) the `pmsencoder.log.directory` system property 2) the `pmsencoder.log.directory` PMS.conf option 3) the [log directory used by PMS](http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=32731#p32731).
 
 ## pmsencoder.script.directory <a name="pmsencoder.script.directory" />
 

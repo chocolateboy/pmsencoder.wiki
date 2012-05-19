@@ -4,7 +4,7 @@ The following options can be defined in `PMS.conf` to customize PMSEncoder.
 
 ## pmsencoder.log.config <a name="pmsencoder.log.config" />
 
-Absolute or relative (to the PMS working directory) path to a custom log4j.xml config file. To store the PMSEncoder logfile under a different name, or in a different location, copy the [[built-in config file|https://github.com/chocolateboy/pmsencoder/blob/master/src/main/resources/log4j_default.xml]], and adjust the appender/File parameter. To decrease or increase the verbosity of the logfile, change category/priority to e.g. "WARN" or "TRACE" respectively.
+Absolute or relative (to the PMS working directory) path to a custom log4j.xml config file. To store the PMSEncoder logfile under a different name, or in a different location, copy the [[built-in config file|https://github.com/chocolateboy/pmsencoder/blob/1.5.x-maintenance/src/main/resources/log4j_default.xml]], and adjust the appender/File parameter. To decrease or increase the verbosity of the logfile, change category/priority to e.g. "WARN" or "TRACE" respectively.
 
 ## pmsencoder.log.directory <a name="pmsencoder.log.directory" />
 

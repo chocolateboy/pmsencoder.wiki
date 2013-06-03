@@ -12,7 +12,7 @@ By default, PMSEncoder writes to a logfile - pmsencoder.log - in the same direct
 
 ## pmsencoder.script.directory <a name="pmsencoder.script.directory" />
 
-PMSEncoder can use custom scripts, similar to [GreaseMonkey](https://secure.wikimedia.org/wikipedia/en/wiki/Greasemonkey) [userscripts](https://www.userscripts.org/), to add support for new sites. These are written in [Groovy](http://groovy.codehaus.org/) (and should have a `.groovy` extension) and can be placed in a script directory. An absolute or relative (to the PMS working directory) path to a script directory can be defined with this property; otherwise, if it exists, PMSEncoder defaults to looking in the `pmsencoder` subdirectory of the PMS working directory.
+PMSEncoder can use custom scripts, similar to [GreaseMonkey](https://secure.wikimedia.org/wikipedia/en/wiki/Greasemonkey) [userscripts](https://www.userscripts.org/), to add support for new sites. These are written in [Groovy](http://groovy.codehaus.org/) (and should have a `.groovy` extension) and can be placed in a script directory. An absolute or relative (to the PMS working directory) path to a script directory can be defined with this property; otherwise, if it exists, PMSEncoder defaults to looking in the `pmsencoder` subdirectory of the PMS [working directory](http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=32731#p32731).
 
 ## pmsencoder.script.poll <a name="pmsencoder.script.poll" />
 

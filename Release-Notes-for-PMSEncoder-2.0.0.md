@@ -1,0 +1,1 @@
+See the [changelog](https://github.com/chocolateboy/pmsencoder/blob/master/CHANGELOG.txt) for a list of DSL changes in this release, or ask on the [forum](http://www.ps3mediaserver.org/forum/viewtopic.php?f=12&t=6644) for help upgrading legacy scripts.

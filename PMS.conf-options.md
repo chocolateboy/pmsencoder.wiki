@@ -40,4 +40,4 @@ In addition, third-party command-line applications should be installed in paths 
 * python.path ([site](http://www.python.org/getit/))
 * rtmpdump.path ([site](http://rtmpdump.mplayerhq.hu/))
 * youtube-dl.max-quality (default: [37](https://secure.wikimedia.org/wikipedia/en/wiki/YouTube#Quality_and_codecs))
-* youtube-dl.path ([site](http://rg3.github.com/youtube-dl/); [Windows .exe](https://github.com/rg3/youtube-dl/raw/master/youtube-dl.exe))
+* youtube-dl.path ([site](http://rg3.github.com/youtube-dl/); [Windows .exe](http://youtube-dl.org/latest/youtube-dl.exe))
